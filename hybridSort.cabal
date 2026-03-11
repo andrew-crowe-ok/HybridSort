@@ -1,0 +1,12 @@
+cabal-version:      3.0
+name:               hybrid-sort
+version:            0.1.0.0
+executable hybrid-sort-bench
+    main-is:          Main.hs
+    build-depends:    base ^>=4.17.0.0,
+                      criterion,
+                      deepseq,
+                      random
+    hs-source-dirs:   .
+    default-language: Haskell2010
+    ghc-options:      -O2
